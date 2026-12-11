@@ -1,10 +1,10 @@
-# **Algorithms Repository 2 🚀**
+# Algorithms Repository 2 
 
 Welcome to my **Algorithms Repository 2**! This repository contains a collection of advanced algorithms and techniques to solve various computational problems. These algorithms are implemented in **Python** and cover a range of topics, from string matching to geometric algorithms.
 
-### **🔍 Algorithms Included**
+### Algorithms Included
 
-- **Search Algorithms 🔎**
+- **Search Algorithms **
   - **Binary Search**
   - **Linear Search**   
   - **Exponential Search**  
@@ -12,41 +12,41 @@ Welcome to my **Algorithms Repository 2**! This repository contains a collection
   - **Jump Search**  
   - **Ternary Search**
 
-- **String Matching Algorithms 🔠**
+- **String Matching Algorithms **
   - **Boyer-Moore**  
   - **Knuth-Morris-Pratt (KMP)**  
   - **Finite Automata String Matching**  
   - **Naive String Matching**
 
-- **String and Number Problems 💡**
+- **String and Number Problems **
   - **Can Be Palindromic**  
   - **Longest Palindromic Substring**  
   - **Palindrome**  
   - **Single Number 1**
 
-- **Geometric Algorithms 🌍**
+- **Geometric Algorithms **
   - **Convex Hull**  
   - **Graham's Scan**  
   - **Line Intersection**
 
 ---
 
-### **📖 What I Learned**
+### What I Learned
 
 These algorithms were developed and learned through my **university coursework**, alongside insights from **YouTube** tutorials and the book **_Grokking Algorithms, Second Edition_**. They provide efficient ways to solve classic problems like searching, string matching, and geometric problems, and I implemented them to gain a deeper understanding of computational complexity and optimization.
 
 ---
 
-### **🔗 References**
+### References
 
 - **Grokking Algorithms, Second Edition**  
   **Aditya Bhargava**  
   _Published by Manning Publications_  
-  [Read More 📘](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
+  [Read More](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
 
 ---
 
-### **🛠️ How to Use the Repository**
+### How to Use the Repository
 
 1. **Clone the repository**:
    ```bash
