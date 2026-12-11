@@ -1,62 +1,53 @@
-# Algorithms Repository 2 
+# Searching, string matching and geometry algorithms in Python
 
-Welcome to my **Algorithms Repository 2**! This repository contains a collection of advanced algorithms and techniques to solve various computational problems. These algorithms are implemented in **Python** and cover a range of topics, from string matching to geometric algorithms.
+Search, string-matching and computational-geometry algorithms, plus a few string and array problems, written in plain Python while studying algorithms at university.
 
-### Algorithms Included
+## Searching
 
-- **Search Algorithms **
-  - **Binary Search**
-  - **Linear Search**   
-  - **Exponential Search**  
-  - **Interpolation Search**  
-  - **Jump Search**  
-  - **Ternary Search**
+| File | Algorithm |
+|---|---|
+| `linear_search.py` | Linear search |
+| `binary_search.py` | Binary search |
+| `jump_search.py` | Jump search |
+| `interpolation_search.py` | Interpolation search |
+| `exponential_search.py` | Exponential search |
+| `ternary_search.py` | Ternary search |
 
-- **String Matching Algorithms **
-  - **Boyer-Moore**  
-  - **Knuth-Morris-Pratt (KMP)**  
-  - **Finite Automata String Matching**  
-  - **Naive String Matching**
+## String matching
 
-- **String and Number Problems **
-  - **Can Be Palindromic**  
-  - **Longest Palindromic Substring**  
-  - **Palindrome**  
-  - **Single Number 1**
+| File | Algorithm |
+|---|---|
+| `naive_string_matching.py` | Naive string matching |
+| `finite_automata_string_matching.py` | String matching with a finite automaton |
+| `knuth_morris_pratt.py` | Knuth–Morris–Pratt (KMP) |
+| `boyer_moore.py` | Boyer–Moore |
 
-- **Geometric Algorithms **
-  - **Convex Hull**  
-  - **Graham's Scan**  
-  - **Line Intersection**
+## Computational geometry
 
----
+| File | Algorithm |
+|---|---|
+| `line_intersection.py` | Do two line segments intersect (orientation test) |
+| `convex_hull.py` | Convex hull |
+| `graham_scan.py` | Convex hull with Graham's scan |
 
-### What I Learned
+## Problems
 
-These algorithms were developed and learned through my **university coursework**, alongside insights from **YouTube** tutorials and the book **_Grokking Algorithms, Second Edition_**. They provide efficient ways to solve classic problems like searching, string matching, and geometric problems, and I implemented them to gain a deeper understanding of computational complexity and optimization.
+| File | Problem |
+|---|---|
+| `is_palindrome.py` | Is a string a palindrome |
+| `can_be_palindromic.py` | Can a string become a palindrome |
+| `longest_palindromic_substring.py` | Longest palindromic substring |
+| `single_number.py` | Single Number: the element that appears once |
 
----
+## Run
 
-### References
+Each file is a standalone script with an example input:
 
-- **Grokking Algorithms, Second Edition**  
-  **Aditya Bhargava**  
-  _Published by Manning Publications_  
-  [Read More](https://www.oreilly.com/library/view/grokking-algorithms-second/9781633438538VE/)
+```bash
+python knuth_morris_pratt.py
+```
 
----
+## References
 
-### How to Use the Repository
-
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/LilithMnatsakanyan/Algorithms_2.git
-   cd Algorithms_2
-   ```
-
-2. **Run the script** for the algorithm you'd like to test (e.g., `binary_search.py` or `exponential_search.py`):
-   ```bash
-   python binary_search.py
-   ```
-
-Each algorithm is written in **Python**, and you can modify inputs to explore different test cases or analyze performance across different datasets.
+- University algorithms course
+- Aditya Bhargava, *Grokking Algorithms*, 2nd edition (Manning)
